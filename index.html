@@ -47,8 +47,8 @@
   .list{display:flex;flex-direction:column;gap:16px}
 
   .nav-item{
-    display:flex;align-items:center;gap:16px;
-    padding:18px 20px;
+    display:flex;align-items:center;gap:14px;
+    padding:18px 18px 18px 20px;
     background:rgba(255,255,255,.85);
     -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
     border:1px solid rgba(255,255,255,.9);
@@ -73,6 +73,21 @@
   .text .t{display:block;font-size:16px;font-weight:600;color:#1e293b}
   .text .d{display:block;font-size:12.5px;color:#94a3b8;margin-top:3px;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  /* 右侧大字说明标签 */
+  .tag{
+    flex:0 0 auto;
+    font-size:24px;
+    font-weight:800;
+    letter-spacing:1px;
+    white-space:nowrap;
+    line-height:1;
+    padding:6px 8px;
+    border-radius:10px;
+  }
+  .tag1{color:#4338ca;background:rgba(99,102,241,.10)}
+  .tag2{color:#047857;background:rgba(16,185,129,.10)}
+  .tag3{color:#b45309;background:rgba(245,158,11,.12)}
 
   .arrow{flex:0 0 auto;color:#cbd5e1;transition:transform .25s,color .25s}
   .nav-item:hover .arrow{transform:translateX(4px);color:#94a3b8}
@@ -111,6 +126,7 @@
           <span class="t">账单计算器</span>
           <span class="d">账单快速计算</span>
         </span>
+        <span class="tag tag1">开票</span>
         <span class="arrow">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                stroke-linecap="round" stroke-linejoin="round">
@@ -137,6 +153,7 @@
           <span class="t">二维码扫码</span>
           <span class="d">二维码识别扫描</span>
         </span>
+        <span class="tag tag2">扫码</span>
         <span class="arrow">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                stroke-linecap="round" stroke-linejoin="round">
@@ -160,6 +177,7 @@
           <span class="t">提取金额</span>
           <span class="d">提取金额数据</span>
         </span>
+        <span class="tag tag3">算账</span>
         <span class="arrow">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                stroke-linecap="round" stroke-linejoin="round">
